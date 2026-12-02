@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/Kashish995/DSAPractice/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kashish995/DSAPractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1254-number-of-closed-islands](https://github.com/Kashish995/DSAPractice/tree/master/1254-number-of-closed-islands) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/Kashish995/DSAPractice/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kashish995/DSAPractice/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Kashish995/DSAPractice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kashish995/DSAPractice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Kashish995/DSAPractice/tree/master/0151-reverse-words-in-a-string) |
 | [0212-word-search-ii](https://github.com/Kashish995/DSAPractice/tree/master/0212-word-search-ii) |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/Kashish995/DSAPractice/tree/master/1147-longest-chunked-palindrome-decomposition) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/Kashish995/DSAPractice/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Kashish995/DSAPractice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Kashish995/DSAPractice/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kashish995/DSAPractice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Kashish995/DSAPractice/tree/master/0149-max-points-on-a-line) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/Kashish995/DSAPractice/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/Kashish995/DSAPractice/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1357-apply-discount-every-n-orders](https://github.com/Kashish995/DSAPractice/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Kashish995/DSAPractice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Kashish995/DSAPractice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -118,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/Kashish995/DSAPractice/tree/master/0174-dungeon-game) |
 | [0354-russian-doll-envelopes](https://github.com/Kashish995/DSAPractice/tree/master/0354-russian-doll-envelopes) |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/Kashish995/DSAPractice/tree/master/1147-longest-chunked-palindrome-decomposition) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/Kashish995/DSAPractice/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Kashish995/DSAPractice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kashish995/DSAPractice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Kashish995/DSAPractice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -178,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/Kashish995/DSAPractice/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Kashish995/DSAPractice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Kashish995/DSAPractice/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Divide and Conquer
@@ -286,8 +291,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0212-word-search-ii](https://github.com/Kashish995/DSAPractice/tree/master/0212-word-search-ii) |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/Kashish995/DSAPractice/tree/master/1255-maximum-score-words-formed-by-letters) |
 ## Trie
 |  |
 | ------- |
 | [0212-word-search-ii](https://github.com/Kashish995/DSAPractice/tree/master/0212-word-search-ii) |
+## Counting
+|  |
+| ------- |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/Kashish995/DSAPractice/tree/master/1255-maximum-score-words-formed-by-letters) |
+## Bitmask
+|  |
+| ------- |
+| [1255-maximum-score-words-formed-by-letters](https://github.com/Kashish995/DSAPractice/tree/master/1255-maximum-score-words-formed-by-letters) |
 <!---LeetCode Topics End-->
