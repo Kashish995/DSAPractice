@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/Kashish995/DSAPractice/tree/master/0060-permutation-sequence) |
 | [0149-max-points-on-a-line](https://github.com/Kashish995/DSAPractice/tree/master/0149-max-points-on-a-line) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/Kashish995/DSAPractice/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
+| [0412-fizz-buzz](https://github.com/Kashish995/DSAPractice/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kashish995/DSAPractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kashish995/DSAPractice/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Kashish995/DSAPractice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/Kashish995/DSAPractice/tree/master/0087-scramble-string) |
 | [0151-reverse-words-in-a-string](https://github.com/Kashish995/DSAPractice/tree/master/0151-reverse-words-in-a-string) |
 | [0212-word-search-ii](https://github.com/Kashish995/DSAPractice/tree/master/0212-word-search-ii) |
+| [0412-fizz-buzz](https://github.com/Kashish995/DSAPractice/tree/master/0412-fizz-buzz) |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/Kashish995/DSAPractice/tree/master/1147-longest-chunked-palindrome-decomposition) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/Kashish995/DSAPractice/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Kashish995/DSAPractice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Kashish995/DSAPractice/tree/master/0412-fizz-buzz) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kashish995/DSAPractice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3894-traffic-signal-color](https://github.com/Kashish995/DSAPractice/tree/master/3894-traffic-signal-color) |
 ## Merge Sort
