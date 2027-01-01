@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0060-permutation-sequence](https://github.com/Kashish995/DSAPractice/tree/master/0060-permutation-sequence) |
 | [0149-max-points-on-a-line](https://github.com/Kashish995/DSAPractice/tree/master/0149-max-points-on-a-line) |
+| [0258-add-digits](https://github.com/Kashish995/DSAPractice/tree/master/0258-add-digits) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/Kashish995/DSAPractice/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0412-fizz-buzz](https://github.com/Kashish995/DSAPractice/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Kashish995/DSAPractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Kashish995/DSAPractice/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Kashish995/DSAPractice/tree/master/0412-fizz-buzz) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Kashish995/DSAPractice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3894-traffic-signal-color](https://github.com/Kashish995/DSAPractice/tree/master/3894-traffic-signal-color) |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Kashish995/DSAPractice/tree/master/0258-add-digits) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Kashish995/DSAPractice/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Backtracking
 |  |
